@@ -2,7 +2,7 @@
 
 ## Feature List:
 
-- Reservation
+- Reservations
 - Reviews
 
 ### Reservations:
