@@ -1,6 +1,6 @@
 
 
-## Features List:
+## Feature List:
 
 - Reservation
 - Reviews
